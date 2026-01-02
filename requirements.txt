@@ -1,0 +1,21 @@
+# # Core diffusion and AI model libraries
+# diffusers
+# transformers
+# accelerate
+# safetensors
+
+# # Character consistency model
+# ip_adapter
+
+# # Model optimization libraries
+# bitsandbytes
+# optimum
+
+# # Pillow for image processing (usually pre-installed)
+# Pillow
+
+# # For downloading the LoRA file
+# requests
+streamlit
+PyMuPDF
+nltk
